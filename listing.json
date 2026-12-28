@@ -1,0 +1,86 @@
+{
+  "name": "postguard",
+  "displayName": "Banned Words & Ad Compliance · PostGuard",
+  "displayNameShort": "Banned Words · PostGuard",
+  "displayNameZh": "违禁词检测与广告法极限词 · PostGuard",
+  "displayNameMiniZh": "违禁词检测·PostGuard",
+  "description": "Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, superlatives and diversion before posting, cite the rule, rewrite flagged lines, re-check. Runs locally.",
+  "descriptionZh": "违禁词检测与广告法极限词：发小红书、抖音、视频号、公众号前逐句查小红书违禁词、违规词、敏感词、极限词和站外导流，写明依据，只改问题句并复查，提醒AI声明和商单广告标识；规则本机运行。",
+  "githubDescription": "Banned words & ad compliance checker for DeepSeek Harness, Cursor & Claude Code. DeepSeek Harness 违禁词检测、广告法极限词与站外导流检查插件：flag risky lines with rule basis, rewrite only flagged sentences, re-check locally.",
+  "capabilities": [
+    "Check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat drafts against layered law, platform, category and custom rules",
+    "Show each flagged sentence with risk level, matched rule, legal or platform basis and fix strategy",
+    "Detect fullwidth, traditional Chinese, zero-width symbol splits and homophone variants on high-risk diversion words",
+    "Rewrite only flagged sentences with fact-lock checks (numbers, names, quotes and AI labels preserved) and re-check",
+    "Rule matching runs locally on your computer; only flagged sentences and neighbors go to your model, with personal details masked"
+  ],
+  "capabilitiesZh": [
+    "按法规、平台、品类和自定义四层规则检查小红书、抖音、视频号和公众号稿件",
+    "逐句标出风险等级、命中的规则、法规或平台依据及改写策略",
+    "支持全半角、繁简、零宽干扰符号归一，并对高风险导流短词启用谐音变体检测",
+    "只改写被标出的句子，核对数字、品名、引语和AI标识不丢失，并自动复查",
+    "规则检测在本机运行；只有需要看语境或改写的句子及前后句交给你正在用的模型，个人信息先打码"
+  ],
+  "keywords": [
+    "违禁词检测",
+    "广告法极限词",
+    "违禁词",
+    "极限词",
+    "广告法",
+    "小红书违禁词",
+    "敏感词",
+    "违规词",
+    "限流",
+    "发文前检查",
+    "零克查词",
+    "句易网",
+    "banned words",
+    "banned",
+    "ad compliance",
+    "prohibited words",
+    "sensitive words",
+    "xiaohongshu",
+    "rednote",
+    "douyin",
+    "deepseek",
+    "mcp",
+    "postguard"
+  ],
+  "coreTerms": [
+    "banned"
+  ],
+  "githubTopics": [
+    "banned",
+    "banned-words",
+    "prohibited-words",
+    "sensitive-words",
+    "ad-compliance",
+    "compliance",
+    "content-moderation",
+    "advertising-law",
+    "xiaohongshu",
+    "rednote",
+    "douyin",
+    "wechat",
+    "copywriting",
+    "chinese",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/postguard.html",
+  "repository": "https://github.com/gifts1912/banned-words-ad-compliance-postguard",
+  "packageNames": {
+    "harness": "dsh-banned-words-ad-compliance-postguard",
+    "mcp": "banned-words-ad-compliance-postguard-mcp"
+  },
+  "category": "productivity"
+}

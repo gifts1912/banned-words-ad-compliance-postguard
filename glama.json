@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "gifts1912"
+  ],
+  "name": "banned-words-ad-compliance-postguard-mcp",
+  "description": "Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, superlatives and diversion before posting, cite the rule, rewrite flagged lines, re-check. Runs locally."
+}

@@ -1,0 +1,42 @@
+{
+  "name": "postguard",
+  "displayName": "Banned Words & Ad Compliance · PostGuard",
+  "version": "0.1.0",
+  "description": "Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, superlatives and diversion before posting, cite the rule, rewrite flagged lines, re-check. Runs locally.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/postguard.html",
+  "documentationUrl": "https://zhiyuanv.com/postguard.html",
+  "privacyPolicyUrl": "https://zhiyuanv.com/postguard.html#privacy",
+  "termsOfServiceUrl": "https://zhiyuanv.com/software.html#privacy",
+  "supportUrl": "https://github.com/gifts1912/banned-words-ad-compliance-postguard/issues",
+  "repository": "https://github.com/gifts1912/banned-words-ad-compliance-postguard",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "违禁词检测",
+    "广告法极限词",
+    "违禁词",
+    "极限词",
+    "广告法",
+    "小红书违禁词",
+    "敏感词",
+    "违规词",
+    "限流",
+    "发文前检查",
+    "banned words",
+    "banned",
+    "ad compliance",
+    "prohibited words",
+    "sensitive words",
+    "xiaohongshu",
+    "rednote",
+    "douyin",
+    "deepseek",
+    "postguard"
+  ],
+  "skills": "./skills/"
+}

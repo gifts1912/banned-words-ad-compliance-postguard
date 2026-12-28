@@ -1,0 +1,78 @@
+{
+  "name": "dsh-banned-words-ad-compliance-postguard",
+  "version": "0.1.0",
+  "description": "Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, superlatives and diversion before posting, cite the rule, rewrite flagged lines, re-check. Runs locally.",
+  "homepage": "https://zhiyuanv.com/postguard.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/banned-words-ad-compliance-postguard.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "违禁词检测",
+    "广告法极限词",
+    "违禁词",
+    "极限词",
+    "广告法",
+    "小红书违禁词",
+    "敏感词",
+    "违规词",
+    "限流",
+    "发文前检查",
+    "零克查词",
+    "句易网",
+    "banned words",
+    "banned",
+    "ad compliance",
+    "prohibited words",
+    "sensitive words",
+    "xiaohongshu",
+    "rednote",
+    "douyin",
+    "deepseek",
+    "mcp",
+    "postguard"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "skills",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

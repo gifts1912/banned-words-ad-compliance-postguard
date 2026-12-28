@@ -1,0 +1,3 @@
+- insert:
+    - id: postguard
+      name: dsh-banned-words-ad-compliance-postguard
