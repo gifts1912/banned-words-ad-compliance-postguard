@@ -1,6 +1,6 @@
 {
   "name": "dsh-banned-words-ad-compliance-postguard",
-  "version": "0.1.1",
+  "version": "0.1.0",
   "description": "Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, superlatives and diversion before posting, cite the rule, rewrite flagged lines, re-check. Runs locally.",
   "homepage": "https://zhiyuanv.com/postguard.html",
   "repository": {
