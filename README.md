@@ -1,6 +1,6 @@
 # Banned Words & Ad Compliance · PostGuard
 
-Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, superlatives and diversion before posting, cite the rule, rewrite flagged lines, re-check. Runs locally.
+Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, sensitive words, superlatives and diversion, cite rules, rewrite flagged lines, re-check locally.
 
 ![PostGuard Overview](https://www.zhiyuanv.com/gifs/demo-postguard-en.gif)
 
@@ -14,7 +14,7 @@ Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channe
 
 # 违禁词检测与广告法极限词 · PostGuard
 
-违禁词检测与广告法极限词：发小红书、抖音、视频号、公众号前逐句查小红书违禁词、违规词、敏感词、极限词和站外导流，写明依据，只改问题句并复查，提醒AI声明和商单广告标识；规则本机运行。
+违禁词检测与广告法极限词：发小红书、抖音、视频号、公众号前逐句查小红书违禁词、抖音违禁词、美妆违禁词、违规词、敏感词和站外导流排查防限流，写明依据只改问题句并复查，提醒AI声明和商单标识；本机运行。
 
 ![PostGuard 中文界面演示](https://www.zhiyuanv.com/gifs/demo-postguard-zh.gif)
 
