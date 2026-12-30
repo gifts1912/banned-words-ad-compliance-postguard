@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 - 2026-12-30
+
+- Open the relevant upgrade view for a blocked action and count only actual paywall views.
+
 ## [0.1.3] - 2026-12-29
 
 - Improved bilingual search metadata, Inkmap-style interactive walkthrough GIFs, and DeepSeek Harness discovery indexing.

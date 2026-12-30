@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/postguard",
   "title": "Banned Words & Ad Compliance · PostGuard",
   "description": "Banned words & ad compliance: check drafts for prohibited words, superlatives & diversion locally.",
-  "version": "0.1.3",
+  "version": "0.1.5",
   "websiteUrl": "https://zhiyuanv.com/postguard.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "banned-words-ad-compliance-postguard-mcp",
-      "version": "0.1.3",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },
