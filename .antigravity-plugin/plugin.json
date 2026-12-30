@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "postguard",
   "displayName": "Banned Words & Ad Compliance · PostGuard",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Banned words & ad compliance: check Xiaohongshu (RedNote), Douyin, WeChat Channels and WeChat posts for banned words, prohibited words, sensitive words, superlatives and diversion, cite rules, rewrite flagged lines, re-check locally.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

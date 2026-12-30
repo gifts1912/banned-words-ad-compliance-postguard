@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "banned-words-ad-compliance-postguard-mcp@0.1.5",
+        "banned-words-ad-compliance-postguard-mcp@0.1.6",
         "mcp"
       ]
     }
